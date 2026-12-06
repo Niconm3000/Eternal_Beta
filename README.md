@@ -4,8 +4,8 @@ Windows Development builds of Project Eternal, Unreal Engine 5.9. The builds are
 
 ## Install the latest build
 
-1. Open the newest release and download every `.zip.0NN` part and `JOIN_AND_EXTRACT.bat` into one empty folder.
-2. Run `JOIN_AND_EXTRACT.bat`. It joins the parts and extracts the game into `Eternal`.
+1. Open the newest release and download `INSTALL_ETERNAL.bat` into an empty folder with about 15 GB free.
+2. Run `INSTALL_ETERNAL.bat`. It downloads the 197 parts, joins them and extracts the game into `Eternal`. If a download fails, run it again. It keeps the parts it already has.
 3. Run `Eternal\Eternal.exe`.
 
 ## Latest build
